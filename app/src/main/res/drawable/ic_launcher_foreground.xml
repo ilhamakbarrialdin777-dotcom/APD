@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left Blue Pillar -->
+    <path
+        android:fillColor="#0D79C1"
+        android:pathData="M17,36 h10 L18,72 h-10 Z" />
+
+    <!-- First Orange Pillar -->
+    <path
+        android:fillColor="#F05A28"
+        android:pathData="M30,36 h10 L31,72 h-10 Z" />
+
+    <!-- Orange Body with punched hole (combined paths with evenOdd fillType) -->
+    <path
+        android:fillColor="#F05A28"
+        android:fillType="evenOdd"
+        android:pathData="M34,72 L43,36 h42 c7,0 11,4 11,10 c0,6 -4,10 -11,10 H48 L44,72 Z M52,42 h22 c4,0 4,8 0,8 h-24 Z" />
+
+    <!-- Blue Support Leg -->
+    <path
+        android:fillColor="#0D79C1"
+        android:pathData="M65,56 h10 L71,72 h-10 Z" />
+</vector>

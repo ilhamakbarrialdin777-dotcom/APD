@@ -1,0 +1,6 @@
+{
+  "name": "WPA APD Monitor",
+  "description": "Sistem Pelaporan, Distribusi, dan Monitoring APD PT. Watu Perkasa Abadi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
